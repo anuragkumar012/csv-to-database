@@ -19,7 +19,7 @@
         }
         
         .container {
-            max-width: 1200px;
+            max-width: 1400px;
             margin: 0 auto;
             background: white;
             border-radius: 15px;
@@ -134,6 +134,7 @@
             text-decoration: none;
             display: inline-block;
             text-align: center;
+            margin: 5px;
         }
         
         .btn-primary {
@@ -156,6 +157,26 @@
             box-shadow: 0 5px 15px rgba(40,167,69,0.3);
         }
         
+        .btn-danger {
+            background: linear-gradient(135deg, #dc3545 0%, #c82333 100%);
+            color: white;
+        }
+        
+        .btn-danger:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(220,53,69,0.3);
+        }
+        
+        .btn-warning {
+            background: linear-gradient(135deg, #ffc107 0%, #e0a800 100%);
+            color: #212529;
+        }
+        
+        .btn-warning:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(255,193,7,0.3);
+        }
+        
         .btn:disabled {
             opacity: 0.6;
             cursor: not-allowed;
@@ -167,6 +188,7 @@
             padding: 30px;
             border-radius: 10px;
             border-left: 4px solid #28a745;
+            margin-bottom: 30px;
         }
         
         .transfer-section h2 {
@@ -178,6 +200,244 @@
             color: #155724;
             margin-bottom: 20px;
             line-height: 1.6;
+        }
+        
+        .data-section {
+            background: #fff;
+            padding: 30px;
+            border-radius: 10px;
+            margin-bottom: 30px;
+            border: 1px solid #dee2e6;
+        }
+        
+        .data-section h2 {
+            color: #2c3e50;
+            margin-bottom: 20px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        
+        .search-box {
+            width: 100%;
+            padding: 12px;
+            border: 2px solid #dee2e6;
+            border-radius: 8px;
+            font-size: 1em;
+            margin-bottom: 20px;
+        }
+        
+        .search-box:focus {
+            outline: none;
+            border-color: #007bff;
+        }
+        
+        .table-container {
+            overflow-x: auto;
+            margin-bottom: 20px;
+            border: 1px solid #dee2e6;
+            border-radius: 8px;
+        }
+        
+        .data-table {
+            width: 100%;
+            border-collapse: collapse;
+            min-width: 800px;
+        }
+        
+        .data-table th,
+        .data-table td {
+            padding: 12px;
+            text-align: left;
+            border-bottom: 1px solid #dee2e6;
+            position: relative;
+        }
+        
+        .data-table th {
+            background: #f8f9fa;
+            font-weight: 600;
+            color: #495057;
+            position: sticky;
+            top: 0;
+            z-index: 10;
+        }
+        
+        .data-table td {
+            background: white;
+        }
+        
+        .data-table tr:hover td {
+            background: #f8f9fa;
+        }
+        
+        .editable-cell {
+            cursor: pointer;
+            transition: background-color 0.2s;
+        }
+        
+        .editable-cell:hover {
+            background: #e3f2fd !important;
+        }
+        
+        .cell-input {
+            width: 100%;
+            padding: 8px;
+            border: 2px solid #007bff;
+            border-radius: 4px;
+            font-size: 14px;
+        }
+        
+        .column-management {
+            background: #fff3cd;
+            padding: 30px;
+            border-radius: 10px;
+            border-left: 4px solid #ffc107;
+            margin-bottom: 30px;
+        }
+        
+        .column-management h2 {
+            color: #856404;
+            margin-bottom: 20px;
+        }
+        
+        .column-form {
+            display: flex;
+            gap: 15px;
+            margin-bottom: 20px;
+            flex-wrap: wrap;
+            align-items: end;
+        }
+        
+        .form-group {
+            display: flex;
+            flex-direction: column;
+            gap: 5px;
+        }
+        
+        .form-group label {
+            font-weight: 600;
+            color: #495057;
+        }
+        
+        .form-control {
+            padding: 10px;
+            border: 2px solid #dee2e6;
+            border-radius: 6px;
+            font-size: 14px;
+            min-width: 150px;
+        }
+        
+        .form-control:focus {
+            outline: none;
+            border-color: #007bff;
+        }
+        
+        .custom-columns-list {
+            background: white;
+            padding: 20px;
+            border-radius: 8px;
+            border: 1px solid #dee2e6;
+        }
+        
+        .custom-column-item {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 10px;
+            border-bottom: 1px solid #eee;
+        }
+        
+        .custom-column-item:last-child {
+            border-bottom: none;
+        }
+        
+        .column-info {
+            display: flex;
+            flex-direction: column;
+            gap: 2px;
+        }
+        
+        .column-name {
+            font-weight: 600;
+            color: #2c3e50;
+        }
+        
+        .column-type {
+            font-size: 0.9em;
+            color: #6c757d;
+        }
+        
+        /* Popup Modal Styles */
+        .popup-overlay {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.5);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            z-index: 1000;
+        }
+        
+        .popup-modal {
+            background: white;
+            border-radius: 10px;
+            padding: 30px;
+            max-width: 500px;
+            width: 90%;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.3);
+            animation: popupSlideIn 0.3s ease-out;
+        }
+        
+        @keyframes popupSlideIn {
+            from {
+                opacity: 0;
+                transform: translateY(-50px) scale(0.9);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0) scale(1);
+            }
+        }
+        
+        .popup-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 20px;
+        }
+        
+        .popup-title {
+            font-size: 1.5em;
+            font-weight: 600;
+            color: #2c3e50;
+            margin: 0;
+        }
+        
+        .popup-close {
+            background: none;
+            border: none;
+            font-size: 1.5em;
+            cursor: pointer;
+            color: #6c757d;
+            padding: 5px;
+        }
+        
+        .popup-close:hover {
+            color: #dc3545;
+        }
+        
+        .popup-content {
+            color: #495057;
+            line-height: 1.6;
+            white-space: pre-line;
+            margin-bottom: 20px;
+        }
+        
+        .popup-actions {
+            text-align: right;
         }
         
         .alert {
@@ -197,6 +457,12 @@
             background: #f8d7da;
             color: #721c24;
             border: 1px solid #f5c6cb;
+        }
+        
+        .alert-info {
+            background: #d1ecf1;
+            color: #0c5460;
+            border: 1px solid #bee5eb;
         }
         
         .loading {
@@ -220,6 +486,19 @@
             100% { transform: rotate(360deg); }
         }
         
+        .pagination {
+            display: flex;
+            justify-content: center;
+            gap: 10px;
+            margin-top: 20px;
+        }
+        
+        .page-info {
+            color: #6c757d;
+            font-size: 14px;
+            margin-bottom: 10px;
+        }
+        
         .footer {
             background: #2c3e50;
             color: white;
@@ -239,6 +518,15 @@
             .header h1 {
                 font-size: 2em;
             }
+            
+            .column-form {
+                flex-direction: column;
+                align-items: stretch;
+            }
+            
+            .form-control {
+                min-width: auto;
+            }
         }
     </style>
 </head>
@@ -246,7 +534,7 @@
     <div class="container">
         <div class="header">
             <h1>CSV to Database System</h1>
-            <p>Upload CSV files and manage your data with duplicate removal</p>
+            <p>Upload CSV files and manage your data with advanced features</p>
         </div>
         
         <div class="content">
@@ -284,7 +572,7 @@
             <!-- Upload Section -->
             <div class="upload-section">
                 <h2>📁 Upload CSV File</h2>
-                <form action="{{ url_for('upload_file') }}" method="post" enctype="multipart/form-data" class="file-upload">
+                <form id="upload-form" enctype="multipart/form-data" class="file-upload">
                     <div class="file-input-wrapper">
                         <input type="file" name="file" accept=".csv" class="file-input" id="file-input" required>
                         <label for="file-input" class="file-input-display">
@@ -312,6 +600,85 @@
                     <p>Processing data transfer...</p>
                 </div>
             </div>
+            
+            <!-- Column Management Section -->
+            <div class="column-management">
+                <h2>🏗️ Column Management</h2>
+                <p>Add new columns to your database or remove existing custom columns.</p>
+                
+                <div class="column-form">
+                    <div class="form-group">
+                        <label for="column-name">Column Name</label>
+                        <input type="text" id="column-name" class="form-control" placeholder="Enter column name">
+                    </div>
+                    <div class="form-group">
+                        <label for="column-type">Column Type</label>
+                        <select id="column-type" class="form-control">
+                            <option value="VARCHAR(255)">Text (Short)</option>
+                            <option value="TEXT">Text (Long)</option>
+                            <option value="INT">Number (Integer)</option>
+                            <option value="DECIMAL(10,2)">Number (Decimal)</option>
+                            <option value="DATE">Date</option>
+                            <option value="TIMESTAMP">Date & Time</option>
+                        </select>
+                    </div>
+                    <button type="button" class="btn btn-success" onclick="addColumn()">Add Column</button>
+                </div>
+                
+                <div class="custom-columns-list" id="custom-columns-list">
+                    <h4>Custom Columns</h4>
+                    <div id="columns-container">
+                        <p class="text-muted">Loading custom columns...</p>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Data Display Section -->
+            <div class="data-section">
+                <h2>📊 Data View</h2>
+                
+                <!-- Table Selection -->
+                <div style="margin-bottom: 20px;">
+                    <label for="table-select" style="font-weight: 600; margin-right: 10px;">Select Table:</label>
+                    <select id="table-select" class="form-control" style="display: inline-block; width: auto; min-width: 200px;">
+                        <option value="clean_data">Clean Data</option>
+                    </select>
+                    <button class="btn btn-primary" onclick="refreshTables()" style="margin-left: 10px;">🔄 Refresh Tables</button>
+                </div>
+                
+                <input type="text" id="search-box" class="search-box" placeholder="Search data... (press Enter to search)">
+                
+                <div class="page-info" id="page-info">Loading data...</div>
+                
+                <div class="table-container">
+                    <table class="data-table" id="data-table">
+                        <thead id="table-head">
+                            <tr>
+                                <th>Loading...</th>
+                            </tr>
+                        </thead>
+                        <tbody id="table-body">
+                            <tr>
+                                <td>Loading data...</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+                
+                <div style="margin: 20px 0; text-align: center;">
+                    <button class="btn btn-warning" id="update-raw-btn" onclick="updateRawData()" style="display: none;">
+                        🔄 Update Raw Data Table
+                    </button>
+                    <p style="font-size: 0.9em; color: #6c757d; margin-top: 10px;">
+                        Click this button after making changes to also update the raw data table
+                    </p>
+                </div>
+                
+                <div class="pagination" id="pagination">
+                    <button class="btn btn-primary" id="prev-btn" onclick="previousPage()" disabled>Previous</button>
+                    <button class="btn btn-primary" id="next-btn" onclick="nextPage()" disabled>Next</button>
+                </div>
+            </div>
         </div>
         
         <div class="footer">
@@ -320,6 +687,44 @@
     </div>
 
     <script>
+        let currentPage = 0;
+        let totalRecords = 0;
+        let currentSearch = '';
+        let editingCell = null;
+        let lastUpdatedRow = null;
+        let currentTable = 'clean_data';
+        
+        // Initialize page
+        document.addEventListener('DOMContentLoaded', function() {
+            loadTables();
+            loadData();
+            loadCustomColumns();
+            
+            // Search functionality
+            document.getElementById('search-box').addEventListener('keypress', function(e) {
+                if (e.key === 'Enter') {
+                    currentSearch = this.value;
+                    currentPage = 0;
+                    loadData();
+                }
+            });
+            
+            // Table selection change
+            document.getElementById('table-select').addEventListener('change', function(e) {
+                currentTable = e.target.value;
+                currentPage = 0;
+                currentSearch = '';
+                document.getElementById('search-box').value = '';
+                loadData();
+            });
+            
+            // Upload form submission
+            document.getElementById('upload-form').addEventListener('submit', function(e) {
+                e.preventDefault();
+                uploadFile();
+            });
+        });
+        
         // Update file input display
         document.getElementById('file-input').addEventListener('change', function(e) {
             const fileName = e.target.files[0]?.name || 'Choose CSV file or drag and drop here';
@@ -348,17 +753,422 @@
                 const result = await response.json();
                 
                 if (result.success) {
-                    alert(`Success: ${result.message}`);
+                    showAlert(`Success: ${result.message}`, 'success');
                     updateStats();
+                    loadData();
                 } else {
-                    alert(`Error: ${result.message}`);
+                    showAlert(`Error: ${result.message}`, 'error');
                 }
             } catch (error) {
-                alert(`Error: ${error.message}`);
+                showAlert(`Error: ${error.message}`, 'error');
             } finally {
                 btn.disabled = false;
                 loading.style.display = 'none';
             }
+        }
+        
+        // Load tables list
+        async function loadTables() {
+            try {
+                const response = await fetch('/get_tables');
+                const result = await response.json();
+                
+                const tableSelect = document.getElementById('table-select');
+                tableSelect.innerHTML = '';
+                
+                result.tables.forEach(table => {
+                    const option = document.createElement('option');
+                    option.value = table.name;
+                    option.textContent = `${table.name} (${table.row_count} rows)`;
+                    tableSelect.appendChild(option);
+                });
+                
+                // Set current table if it exists
+                if (result.tables.find(t => t.name === currentTable)) {
+                    tableSelect.value = currentTable;
+                } else if (result.tables.length > 0) {
+                    currentTable = result.tables[0].name;
+                    tableSelect.value = currentTable;
+                }
+            } catch (error) {
+                console.error('Error loading tables:', error);
+            }
+        }
+        
+        // Refresh tables
+        function refreshTables() {
+            loadTables();
+            loadData();
+        }
+        
+        // Upload file function
+        async function uploadFile() {
+            const fileInput = document.getElementById('file-input');
+            const file = fileInput.files[0];
+            
+            if (!file) {
+                showAlert('Please select a file', 'error');
+                return;
+            }
+            
+            const formData = new FormData();
+            formData.append('file', file);
+            
+            const uploadBtn = document.querySelector('#upload-form button[type="submit"]');
+            const originalText = uploadBtn.textContent;
+            uploadBtn.disabled = true;
+            uploadBtn.textContent = 'Uploading...';
+            
+            try {
+                const response = await fetch('/upload', {
+                    method: 'POST',
+                    body: formData
+                });
+                
+                const result = await response.json();
+                
+                if (result.success) {
+                    if (result.action === 'created_new') {
+                        // Show popup for new table creation
+                        showPopup('New Table Created!', 
+                            `Created new table "${result.table}" with ${result.rows} records.\n\nColumn differences:\n` +
+                            `Missing columns: ${result.columns_mismatch.missing.join(', ') || 'None'}\n` +
+                            `Extra columns: ${result.columns_mismatch.extra.join(', ') || 'None'}`, 
+                            'success');
+                    } else {
+                        // Show popup for existing table insertion
+                        showPopup('Data Inserted!', 
+                            `Successfully inserted ${result.rows} records into existing table "${result.table}".`, 
+                            'success');
+                    }
+                    
+                    // Refresh tables and data
+                    loadTables();
+                    updateStats();
+                    
+                    // Switch to the new/updated table
+                    currentTable = result.table;
+                    document.getElementById('table-select').value = currentTable;
+                    loadData();
+                } else {
+                    showAlert(`Upload failed: ${result.message}`, 'error');
+                }
+            } catch (error) {
+                showAlert(`Upload error: ${error.message}`, 'error');
+            } finally {
+                uploadBtn.disabled = false;
+                uploadBtn.textContent = originalText;
+                fileInput.value = '';
+                document.querySelector('.file-input-display').innerHTML = 
+                    '<strong>Choose CSV file</strong> or drag and drop here<br><small>Only .csv files are allowed</small>';
+            }
+        }
+        
+        // Load data with search and pagination
+        async function loadData() {
+            try {
+                const offset = currentPage * 10;
+                const url = `/get_data?search=${encodeURIComponent(currentSearch)}&limit=10&offset=${offset}&table=${encodeURIComponent(currentTable)}`;
+                const response = await fetch(url);
+                const result = await response.json();
+                
+                totalRecords = result.total_count;
+                displayData(result.data, result.columns);
+                updatePagination();
+                updatePageInfo(result.current_count, result.total_count);
+            } catch (error) {
+                console.error('Error loading data:', error);
+                showAlert('Error loading data', 'error');
+            }
+        }
+        
+        // Display data in table
+        function displayData(data, columns) {
+            const tableHead = document.getElementById('table-head');
+            const tableBody = document.getElementById('table-body');
+            
+            // Create header
+            const headerRow = document.createElement('tr');
+            columns.forEach(column => {
+                const th = document.createElement('th');
+                th.textContent = column;
+                headerRow.appendChild(th);
+            });
+            tableHead.innerHTML = '';
+            tableHead.appendChild(headerRow);
+            
+            // Create body
+            tableBody.innerHTML = '';
+            if (data.length === 0) {
+                const row = document.createElement('tr');
+                const cell = document.createElement('td');
+                cell.colSpan = columns.length;
+                cell.textContent = 'No data found';
+                cell.style.textAlign = 'center';
+                row.appendChild(cell);
+                tableBody.appendChild(row);
+                return;
+            }
+            
+            data.forEach(row => {
+                const tr = document.createElement('tr');
+                columns.forEach(column => {
+                    const td = document.createElement('td');
+                    const value = row[column];
+                    td.textContent = value || '';
+                    
+                    // Make cells editable (except system columns)
+                    if (!['id', 'upload_timestamp', 'transfer_timestamp', 'row_hash'].includes(column)) {
+                        td.classList.add('editable-cell');
+                        td.addEventListener('click', () => editCell(td, row.id, column, value));
+                    }
+                    
+                    tr.appendChild(td);
+                });
+                tableBody.appendChild(tr);
+            });
+        }
+        
+        // Edit cell functionality
+        function editCell(cell, rowId, columnName, currentValue) {
+            if (editingCell) return; // Prevent multiple edits
+            
+            editingCell = cell;
+            const originalValue = currentValue || '';
+            
+            const input = document.createElement('input');
+            input.type = 'text';
+            input.value = originalValue;
+            input.className = 'cell-input';
+            
+            cell.innerHTML = '';
+            cell.appendChild(input);
+            input.focus();
+            input.select();
+            
+            const saveEdit = async () => {
+                const newValue = input.value;
+                
+                try {
+                    const response = await fetch('/update_cell', {
+                        method: 'POST',
+                        headers: {
+                            'Content-Type': 'application/json',
+                        },
+                        body: JSON.stringify({
+                            row_id: rowId,
+                            column_name: columnName,
+                            new_value: newValue
+                        })
+                    });
+                    
+                    const result = await response.json();
+                    
+                    if (result.success) {
+                        cell.textContent = newValue;
+                        showAlert('Cell updated successfully', 'success');
+                        
+                        // Show the raw data update button
+                        lastUpdatedRow = {rowId, columnName, newValue};
+                        document.getElementById('update-raw-btn').style.display = 'inline-block';
+                    } else {
+                        cell.textContent = originalValue;
+                        showAlert(`Error: ${result.message}`, 'error');
+                    }
+                } catch (error) {
+                    cell.textContent = originalValue;
+                    showAlert(`Error: ${error.message}`, 'error');
+                }
+                
+                editingCell = null;
+            };
+            
+            const cancelEdit = () => {
+                cell.textContent = originalValue;
+                editingCell = null;
+            };
+            
+            input.addEventListener('blur', saveEdit);
+            input.addEventListener('keypress', (e) => {
+                if (e.key === 'Enter') {
+                    saveEdit();
+                } else if (e.key === 'Escape') {
+                    cancelEdit();
+                }
+            });
+        }
+        
+        // Update raw data function
+        async function updateRawData() {
+            if (!lastUpdatedRow) {
+                showAlert('No recent changes to update in raw data', 'info');
+                return;
+            }
+            
+            const btn = document.getElementById('update-raw-btn');
+            const originalText = btn.textContent;
+            btn.disabled = true;
+            btn.textContent = 'Updating...';
+            
+            try {
+                const response = await fetch('/update_cell_raw', {
+                    method: 'POST',
+                    headers: {
+                        'Content-Type': 'application/json',
+                    },
+                    body: JSON.stringify({
+                        row_id: lastUpdatedRow.rowId,
+                        column_name: lastUpdatedRow.columnName,
+                        new_value: lastUpdatedRow.newValue
+                    })
+                });
+                
+                const result = await response.json();
+                
+                if (result.success) {
+                    showAlert(result.message, 'success');
+                    btn.style.display = 'none';
+                    lastUpdatedRow = null;
+                } else {
+                    showAlert(`Error: ${result.message}`, 'error');
+                }
+            } catch (error) {
+                showAlert(`Error: ${error.message}`, 'error');
+            } finally {
+                btn.disabled = false;
+                btn.textContent = originalText;
+            }
+        }
+        
+        // Add column functionality
+        async function addColumn() {
+            const columnName = document.getElementById('column-name').value.trim();
+            const columnType = document.getElementById('column-type').value;
+            
+            if (!columnName) {
+                showAlert('Please enter a column name', 'error');
+                return;
+            }
+            
+            try {
+                const response = await fetch('/add_column', {
+                    method: 'POST',
+                    headers: {
+                        'Content-Type': 'application/json',
+                    },
+                    body: JSON.stringify({
+                        column_name: columnName,
+                        column_type: columnType
+                    })
+                });
+                
+                const result = await response.json();
+                
+                if (result.success) {
+                    showAlert(result.message, 'success');
+                    document.getElementById('column-name').value = '';
+                    loadCustomColumns();
+                    loadData(); // Refresh data to show new column
+                } else {
+                    showAlert(`Error: ${result.message}`, 'error');
+                }
+            } catch (error) {
+                showAlert(`Error: ${error.message}`, 'error');
+            }
+        }
+        
+        // Delete column functionality
+        async function deleteColumn(columnName) {
+            if (!confirm(`Are you sure you want to delete the column "${columnName}"? This action cannot be undone.`)) {
+                return;
+            }
+            
+            try {
+                const response = await fetch('/delete_column', {
+                    method: 'POST',
+                    headers: {
+                        'Content-Type': 'application/json',
+                    },
+                    body: JSON.stringify({
+                        column_name: columnName
+                    })
+                });
+                
+                const result = await response.json();
+                
+                if (result.success) {
+                    showAlert(result.message, 'success');
+                    loadCustomColumns();
+                    loadData(); // Refresh data to remove column
+                } else {
+                    showAlert(`Error: ${result.message}`, 'error');
+                }
+            } catch (error) {
+                showAlert(`Error: ${error.message}`, 'error');
+            }
+        }
+        
+        // Load custom columns
+        async function loadCustomColumns() {
+            try {
+                const response = await fetch('/get_custom_columns');
+                const result = await response.json();
+                
+                const container = document.getElementById('columns-container');
+                container.innerHTML = '';
+                
+                if (result.columns.length === 0) {
+                    container.innerHTML = '<p style="color: #6c757d;">No custom columns added yet.</p>';
+                    return;
+                }
+                
+                result.columns.forEach(column => {
+                    const item = document.createElement('div');
+                    item.className = 'custom-column-item';
+                    
+                    item.innerHTML = `
+                        <div class="column-info">
+                            <div class="column-name">${column.name}</div>
+                            <div class="column-type">${column.type}</div>
+                        </div>
+                        <button class="btn btn-danger" onclick="deleteColumn('${column.name}')">Delete</button>
+                    `;
+                    
+                    container.appendChild(item);
+                });
+            } catch (error) {
+                console.error('Error loading custom columns:', error);
+            }
+        }
+        
+        // Pagination functions
+        function nextPage() {
+            if ((currentPage + 1) * 10 < totalRecords) {
+                currentPage++;
+                loadData();
+            }
+        }
+        
+        function previousPage() {
+            if (currentPage > 0) {
+                currentPage--;
+                loadData();
+            }
+        }
+        
+        function updatePagination() {
+            const prevBtn = document.getElementById('prev-btn');
+            const nextBtn = document.getElementById('next-btn');
+            
+            prevBtn.disabled = currentPage === 0;
+            nextBtn.disabled = (currentPage + 1) * 10 >= totalRecords;
+        }
+        
+        function updatePageInfo(currentCount, totalCount) {
+            const pageInfo = document.getElementById('page-info');
+            const start = currentPage * 10 + 1;
+            const end = currentPage * 10 + currentCount;
+            pageInfo.textContent = `Showing ${start}-${end} of ${totalCount} records`;
         }
         
         // Update statistics
@@ -373,6 +1183,68 @@
                 document.getElementById('duplicates-removed').textContent = stats.duplicates_removed;
             } catch (error) {
                 console.error('Error updating stats:', error);
+            }
+        }
+        
+        // Show alert message
+        function showAlert(message, type = 'info') {
+            const alertDiv = document.createElement('div');
+            alertDiv.className = `alert alert-${type}`;
+            alertDiv.textContent = message;
+            
+            const container = document.querySelector('.container');
+            container.insertBefore(alertDiv, container.firstChild);
+            
+            setTimeout(() => {
+                alertDiv.remove();
+            }, 5000);
+        }
+        
+        // Show popup modal
+        function showPopup(title, message, type = 'info') {
+            const overlay = document.createElement('div');
+            overlay.className = 'popup-overlay';
+            
+            const modal = document.createElement('div');
+            modal.className = 'popup-modal';
+            
+            const icon = type === 'success' ? '✅' : type === 'error' ? '❌' : 'ℹ️';
+            
+            modal.innerHTML = `
+                <div class="popup-header">
+                    <h3 class="popup-title">${icon} ${title}</h3>
+                    <button class="popup-close" onclick="closePopup()">&times;</button>
+                </div>
+                <div class="popup-content">${message}</div>
+                <div class="popup-actions">
+                    <button class="btn btn-primary" onclick="closePopup()">OK</button>
+                </div>
+            `;
+            
+            overlay.appendChild(modal);
+            document.body.appendChild(overlay);
+            
+            // Close on overlay click
+            overlay.addEventListener('click', function(e) {
+                if (e.target === overlay) {
+                    closePopup();
+                }
+            });
+            
+            // Close on escape key
+            document.addEventListener('keydown', function escapeHandler(e) {
+                if (e.key === 'Escape') {
+                    closePopup();
+                    document.removeEventListener('keydown', escapeHandler);
+                }
+            });
+        }
+        
+        // Close popup modal
+        function closePopup() {
+            const overlay = document.querySelector('.popup-overlay');
+            if (overlay) {
+                overlay.remove();
             }
         }
         
